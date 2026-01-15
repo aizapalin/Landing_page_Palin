@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tokyo Twist - Every Bite, A Twist of Tokyo!</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- BACKGROUND IMAGE -->
+  <div class="background"></div>
+
+  <div class="container">
+
+    <!--============================= HEADER =============================-->
+    <header>
+      <div class="inner header-content">
+        <div class="logo"><i class="fas fa-utensils"></i> Tokyo Twist</div>
+
+        <nav id="nav">
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#pricing">Meal Plans</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="buttons">
+          <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </div>
+          <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+          </div>
+          <!-- Cart Panel -->
+        <div class="cart-panel" id="cartPanel">
+        <h3>Your Cart</h3>
+          <ul class="cart-items" id="cartItems">
+          <!-- Items will be dynamically added here -->
+          </ul>
+            <div class="cart-total">
+              Total: ₱<span id="cartTotal">0</span>
+            </div>
+  <button id="closeCart" class="btn btn-secondary">Close Cart</button>
+</div>
+
+        </div>
+      </div>
+    </header>
+
+    <!--============================= HERO =============================-->
+    <section class="hero" id="hero">
+      <div class="inner">
+        <div class="hero-text">
+          <h1>Every Bite, A Twist of Tokyo!</h1>
+          <p>Experience authentic Japanese street foods prepared with love and flavor. Explore our menu and discover your favorites today!</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary">Explore Menu</button>
+            <button class="btn btn-secondary">Order Now</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="ramen.png" alt="Tokyo Twist Food" id="heroImage">
+        </div>
+        
+      </div>
+    </section>
+
+    <!--============================= MENU =============================-->
+    <section class="popular-dishes" id="menu">
+      <div class="inner">
+        <h2>Our Popular Menu</h2>
+
+        <!-- Main Dishes Slider -->
+        <h3>Main Dishes</h3>
+        <div class="slider" id="main-dishes-slider">
+          <button class="slide-btn prev">&#10094;</button>
+          <div class="slides">
+            <div class="dish" data-img="okonomiyaki.jpg">
+              <img src="okonomiyaki.jpg" alt="Okonomiyaki">
+              <h3>Okonomiyaki</h3>
+              <p>Savory Japanese pancake with cabbage, meat, and sauce.</p>
+              <span class="price">₱150.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="karaage.jpg">
+              <img src="karaage.jpg" alt="Karaage">
+              <h3>Karaage</h3>
+              <p>Japanese fried chicken, crispy and juicy.</p>
+              <span class="price">₱130.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="yakitori.jpg">
+              <img src="yakitori.jpg" alt="Yakitori">
+              <h3>Yakitori</h3>
+              <p>Grilled skewered chicken with savory sauce.</p>
+              <span class="price">₱120.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="tonkatsu.jpg">
+              <img src="tonkatsu.jpg" alt="Tonkatsu">
+              <h3>Tonkatsu</h3>
+              <p>Crispy breaded pork cutlet with savory sauce.</p>
+              <span class="price">₱180.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="udon.jpg">
+              <img src="udon.jpg" alt="Udon">
+              <h3>Udon</h3>
+              <p>Thick Japanese noodles in a savory broth.</p>
+              <span class="price">₱160.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="ramen.jpg">
+              <img src="ramen.jpg" alt="Ramen">
+              <h3>Ramen</h3>
+              <p>Rich and flavorful Japanese noodle soup.</p>
+              <span class="price">₱170.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+          </div>
+          <button class="slide-btn next">&#10095;</button>
+        </div>
+
+        <!-- Desserts Slider -->
+        <h3>Desserts</h3>
+        <div class="slider" id="desserts-slider">
+          <button class="slide-btn prev">&#10094;</button>
+          <div class="slides">
+            <div class="dish" data-img="matchaicecream.jpg">
+              <img src="matchaicecream.jpg" alt="Matcha Ice Cream">
+              <h3>Matcha Ice Cream</h3>
+              <p>Refreshing green tea flavored ice cream.</p>
+              <span class="price">₱100.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="mochi.jpg">
+              <img src="mochi.jpg" alt="Mochi">
+              <h3>Mochi</h3>
+              <p>Chewy rice cake filled with sweet red bean paste.</p>
+              <span class="price">₱90.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="mitarashi dango.jpg">
+              <img src="mitarashi dango.jpg" alt="Mitarashi Dango">
+              <h3>Mitarashi Dango</h3>
+              <p>Skewered rice dumplings glazed with sweet soy sauce.</p>
+              <span class="price">₱80.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="senbei.jpg">
+              <img src="senbei.jpg" alt="Senbei">
+              <h3>Senbei</h3>
+              <p>Crispy Japanese rice crackers with savory flavor.</p>
+              <span class="price">₱70.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="dorayaki.jpg">
+              <img src="dorayaki.jpg" alt="Dorayaki">
+              <h3>Dorayaki</h3>
+              <p>Fluffy pancakes filled with sweet red bean paste.</p>
+              <span class="price">₱110.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="takoyaki.jpg">
+              <img src="takoyaki.jpg" alt="Takoyaki">
+              <h3>Takoyaki</h3>
+              <p>Ball-shaped snack filled with pieces of octopus and served with sauce.</p>
+              <span class="price">₱120.00</span>
+              <button class="add-to-cart">+</button>
+          </div>
+          <div class="dish" data-img="anmitsu.jpg">
+              <img src="anmitsu.jpg" alt="Anmitsu">
+              <h3>Anmitsu</h3>
+              <p>Traditional Japanese dessert with agar jelly, sweet red beans, and fruit.</p>
+              <span class="price">₱100.00</span>
+              <button class="add-to-cart">+</button>
+            </div>
+            <div class="dish" data-img="yokan.jpg">
+              <img src="yokan.jpg" alt="Yokan">
+              <h3>Yokan</h3>
+              <p>Sweet jellied dessert made from red bean paste, agar, and sugar.</p>
+              <span class="price">₱90.00</span>
+              <button class="add-to-cart">+</button>
+          </div>
+          <button class="slide-btn next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!--============================= MEAL PLANS =============================-->
+    <section class="meal-plans" id="pricing">
+      <div class="inner">
+        <h2>Our Meal Plans</h2>
+        <div class="pricing-cards">
+          <div class="price-card recommended">
+            <h3>Solo Set</h3>
+            <h4>₱299.00</h4>
+            <ul>
+              <li><i class="fas fa-utensils"></i> 1 Main Dish</li>
+              <li><i class="fas fa-ice-cream"></i> 1 Dessert</li>
+              <li><i class="fas fa-wine-glass"></i> Free Drink</li>
+            </ul>
+            <button class="btn btn-primary">Order Now</button>
+          </div>
+          <div class="price-card">
+            <h3>Family Set</h3>
+            <h4>₱899.00</h4>
+            <ul>
+              <li><i class="fas fa-utensils"></i> 3 Main Dishes</li>
+              <li><i class="fas fa-ice-cream"></i> 3 Desserts</li>
+              <li><i class="fas fa-wine-glass"></i> Free Drinks</li>
+            </ul>
+            <button class="btn btn-primary">Order Now</button>
+          </div>
+          <div class="price-card">
+            <h3>Party Set</h3>
+            <h4>₱1499</h4>
+            <ul>
+              <li><i class="fas fa-utensils"></i> 5 Main Dishes</li>
+              <li><i class="fas fa-ice-cream"></i> 5 Desserts</li>
+              <li><i class="fas fa-wine-glass"></i> Free Drinks</li>
+            </ul>
+            <button class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--============================= TESTIMONIALS / REVIEWS =============================-->
+<section class="testimonials" id="testimonials">
+  <div class="inner">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-cards">
+
+      <div class="testimonial-card">
+        <p>"Tokyo Twist has the best ramen I've ever tasted! The flavors are authentic and the service is amazing."</p>
+        <h4><i class="fas fa-user"></i> Alice Johnson</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"I love the meal plans! Perfect for a family night in. Every dish is fresh and delicious."</p>
+        <h4><i class="fas fa-user"></i> Mark Lee</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"The desserts are heavenly! The Matcha Ice Cream is my favorite. Highly recommend Tokyo Twist."</p>
+        <h4><i class="fas fa-user"></i> Sophie Kim</h4>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!--============================= ABOUT US =============================-->
+    <section class="about-us" id="about">
+      <div class="inner">
+        <h2>About Tokyo Twist</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Tokyo Twist is a vibrant Japanese street food restaurant that brings the authentic flavors of Tokyo to your table. 
+              Our mission is to provide delicious, high-quality dishes that capture the essence of Japanese cuisine in a fun and casual setting. 
+              Whether you're craving savory main dishes or sweet desserts, Tokyo Twist has something for everyone!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--============================= CONTACT =============================-->
+    <section class="contact-section" id="contact">
+      <div class="inner">
+        <h2>Contact Us</h2>
+        <div class="contact-container">
+          <div class="contact-left">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button class="btn btn-primary">Send Message</button>
+          </div>
+          <div class="contact-right">
+            <div class="social-icons">
+              <a href="https://www.facebook.com/index.php?next=https%3A%2F%2Fwww.facebook.com%2Fmessages%2Ft%2F8422478251134820&deoia=1&no_universal_links=1"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="map">[Map Placeholder]</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--============================= FOOTER =============================-->
+    <footer>
+      <div class="inner">
+        <p>&copy; 2026 Tokyo Twist. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
